@@ -1,15 +1,15 @@
-name: My schedule Job
+name: My Schedule Job
 
-on: 
+on:
   schedule:
-    - cron : "0 0 * * *"
+    - cron: "0 0 * * *"
 
-  jobs:
-    run-script :
-      runs-on : ubuntu-latest
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
 
-  steps :
-    -name : Print Message
-    run : echo "New schedule"
+    steps:
+      - name: Print Message
+        run: echo "New schedule"
       
 
